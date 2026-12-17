@@ -1,5 +1,4 @@
 import asyncio
-from datetime import datetime
 
 from wax import create_hive_chain
 from hiveio_api.rc_api.rc_api_client import RcApi
@@ -20,14 +19,14 @@ async def main():
     rc_gtg = response.rc_accounts[0]
 
     rc_manabar = chain.calculate_current_manabar_value(
-        head_block_time=datetime.fromisoformat(gdpo.time),
+        head_block_time=gdpo.time,
         max_mana=rc_gtg.max_rc,
         current_mana=rc_gtg.rc_manabar.current_mana,
         last_update_time=rc_gtg.rc_manabar.last_update_time,
     )
 
     rc_manabar_full_regeneration_time = chain.calculate_manabar_full_regeneration_time(
-        head_block_time=datetime.fromisoformat(gdpo.time),
+        head_block_time=gdpo.time,
         max_mana=rc_gtg.max_rc,
         current_mana=rc_gtg.rc_manabar.current_mana,
         last_update_time=rc_gtg.rc_manabar.last_update_time,

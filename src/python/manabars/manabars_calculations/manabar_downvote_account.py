@@ -1,5 +1,4 @@
 import asyncio
-from datetime import datetime
 
 from wax import create_hive_chain
 
@@ -18,14 +17,14 @@ async def main():
     downvote_max_mana = int(post_voting_power) * (downvote_pool_percent / 100)
 
     downvote_manabar = chain.calculate_current_manabar_value(
-        head_block_time=datetime.fromisoformat(gdpo.time),
+        head_block_time=gdpo.time,
         max_mana=int(downvote_max_mana),
         current_mana=gtg.downvote_manabar.current_mana,
         last_update_time=gtg.downvote_manabar.last_update_time,
     )
 
     downvote_manabar_full_regeneration_time = chain.calculate_manabar_full_regeneration_time(
-        head_block_time=datetime.fromisoformat(gdpo.time),
+        head_block_time=gdpo.time,
         max_mana=int(downvote_max_mana),
         current_mana=gtg.downvote_manabar.current_mana,
         last_update_time=gtg.downvote_manabar.last_update_time,

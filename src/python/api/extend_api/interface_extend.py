@@ -1,12 +1,13 @@
 import asyncio
 
-from msgspec import Struct
+from dataclasses import dataclass
 
 from beekeepy.handle.remote import AbstractAsyncApi
 from wax import create_hive_chain
 
 
-class BlockHeader(Struct):
+@dataclass
+class BlockHeader:
     previous: str
     timestamp: str
     witness: str
@@ -14,9 +15,10 @@ class BlockHeader(Struct):
     extensions: list
 
 
-# Define a class-structure for the block header using msgspec's Struct
-class BlockHeaderResponse(Struct):
-    header: BlockHeader  # Define a structure for the block header using msgspec's Struct
+# Define a class-structure for the block header using a dataclass
+@dataclass
+class BlockHeaderResponse:
+    header: BlockHeader  # Define a structure for the block header using a dataclass
 
 
 # Define an API for interacting with block headers
