@@ -5,7 +5,7 @@ import BeekeeperSigner from '@hiveio/wax-signers-beekeeper';
 
 const jsFiles = fs.readdirSync('.').filter(file => file.endsWith('.js') && !file.endsWith('runner.js')).map(file => `./${file}`);
 
-const beekeeper = await beekeeperFactory({ enableLogs: false });
+const beekeeper = await beekeeperFactory();
 
 const session = beekeeper.createSession('my.salt');
 
