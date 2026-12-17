@@ -7,32 +7,32 @@ settings:
 catalogs:
   hiveio-toolset:
     '@hiveio/wax':
-      specifier: 1.28.8-stable.261028191145
-      version: 1.28.8-stable.261028191145
+      specifier: 1.28.10-rc1-stable.261211184218
+      version: 1.28.10-rc1-stable.261211184218
     '@hiveio/wax-signers-beekeeper':
-      specifier: 1.28.8-stable.261028191145
-      version: 1.28.8-stable.261028191145
+      specifier: 1.28.10-rc1-stable.261211184218
+      version: 1.28.10-rc1-stable.261211184218
   typescript-toolset:
     typescript:
       specifier: 6.0.3
       version: 6.0.3
 
 overrides:
-  '@hiveio/beekeeper': 1.28.9-rc0-stable.261028200530
+  '@hiveio/beekeeper': 1.28.10
 
 importers:
 
   .:
     dependencies:
       '@hiveio/beekeeper':
-        specifier: 1.28.9-rc0-stable.261028200530
-        version: 1.28.9-rc0-stable.261028200530
+        specifier: 1.28.10
+        version: 1.28.10
       '@hiveio/wax':
         specifier: catalog:hiveio-toolset
-        version: 1.28.8-stable.261028191145
+        version: 1.28.10-rc1-stable.261211184218
       '@hiveio/wax-signers-beekeeper':
         specifier: catalog:hiveio-toolset
-        version: 1.28.8-stable.261028191145
+        version: 1.28.10-rc1-stable.261211184218
     devDependencies:
       '@types/node':
         specifier: '24'
@@ -46,15 +46,15 @@ importers:
 
 packages:
 
-  '@hiveio/beekeeper@1.28.9-rc0-stable.261028200530':
-    resolution: {integrity: sha1-nzTNga2OqN6212HzkKyHGZoMuAk=, tarball: https://gitlab.syncad.com/api/v4/projects/558/packages/npm/@hiveio/beekeeper/-/@hiveio/beekeeper-1.28.9-rc0-stable.261028200530.tgz}
+  '@hiveio/beekeeper@1.28.10':
+    resolution: {integrity: sha1-DtS3i6QAIDeU2rqMw7iJiSO6rVY=, tarball: https://gitlab.syncad.com/api/v4/projects/558/packages/npm/@hiveio/beekeeper/-/@hiveio/beekeeper-1.28.10.tgz}
     engines: {node: '>=24'}
 
-  '@hiveio/wax-signers-beekeeper@1.28.8-stable.261028191145':
-    resolution: {integrity: sha1-14foFq3qVlDH4nZE4a53ChRjqbw=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax-signers-beekeeper/-/@hiveio/wax-signers-beekeeper-1.28.8-stable.261028191145.tgz}
+  '@hiveio/wax-signers-beekeeper@1.28.10-rc1-stable.261211184218':
+    resolution: {integrity: sha1-6wxL2gXstbRUC03zaPSF3taAMKs=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax-signers-beekeeper/-/@hiveio/wax-signers-beekeeper-1.28.10-rc1-stable.261211184218.tgz}
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
-    resolution: {integrity: sha1-FT9OHciWwgkExNyutr7xtQRs9Oo=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.8-stable.261028191145.tgz}
+  '@hiveio/wax@1.28.10-rc1-stable.261211184218':
+    resolution: {integrity: sha1-WpC3sN9WyZkV+/JGuSVhmcvlFJY=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.10-rc1-stable.261211184218.tgz}
     engines: {node: '>=24'}
 
   '@types/node@24.19.2':
@@ -144,14 +144,14 @@ packages:
 
 snapshots:
 
-  '@hiveio/beekeeper@1.28.9-rc0-stable.261028200530': {}
+  '@hiveio/beekeeper@1.28.10': {}
 
-  '@hiveio/wax-signers-beekeeper@1.28.8-stable.261028191145':
+  '@hiveio/wax-signers-beekeeper@1.28.10-rc1-stable.261211184218':
     dependencies:
-      '@hiveio/beekeeper': 1.28.9-rc0-stable.261028200530
-      '@hiveio/wax': 1.28.8-stable.261028191145
+      '@hiveio/beekeeper': 1.28.10
+      '@hiveio/wax': 1.28.10-rc1-stable.261211184218
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
+  '@hiveio/wax@1.28.10-rc1-stable.261211184218':
     dependencies:
       events: 3.3.0
 

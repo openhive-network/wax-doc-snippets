@@ -9,7 +9,7 @@ Code snippets for Hive blockchain documentation in TypeScript and Python. These 
 - **Runtime:** Node.js 24 — the single version common-ci-configuration pins (`NODE_VERSION`); CI and the AIDEV runtime image get it from ccc's `node-test-tools` image
 - **Package Manager:** pnpm 10.33.0 (ccc's `PNPM_VERSION`)
 - **Languages:** TypeScript 6.0 (ccc's `typescript-toolset` catalog), Python
-- **Core Libraries** (ccc's `hiveio-toolset` catalog, the 1.28.8 Hive release line):
+- **Core Libraries** (ccc's `hiveio-toolset` catalog, the 1.28.10 Hive release line):
   - `@hiveio/wax` - WAX library for Hive blockchain
   - `@hiveio/beekeeper` - Key/wallet management
   - `@hiveio/wax-signers-beekeeper` - Beekeeper integration for WAX
